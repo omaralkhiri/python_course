@@ -1,0 +1,48 @@
+# Python Comments: Documentation and Best Practices  
+
+## Overview  
+Comments in Python are annotations in the code that are ignored by the interpreter. They are solely intended to provide additional context or explanations for developers. Comments are written using a hash symbol (`#`), and any text following it on the same line is treated as a comment.  
+
+## Usage of Comments  
+### Single-Line Comments  
+To add a short comment, use `#` followed by the explanatory text:  
+```python  
+# Calculate the total cost of apples  
+total_cost = apple_amount * apple_price  
+```  
+
+### Multi-Line Comments  
+For longer comments, each line should start with `#`:  
+```python  
+# This function calculates the total cost  
+# based on the number of apples and their price.  
+# Returns the final amount after applying tax.  
+```  
+
+### Commenting Out Code  
+Comments can temporarily disable code without deleting it:  
+```python  
+# apple_price = 1.50  # Temporarily disabled for testing  
+print(apple_amount)   # This line will still execute  
+```  
+
+## Best Practices  
+1. **Self-Documenting Code**  
+   - Strive to write clear, readable code with meaningful variable and function names.  
+   - Avoid unnecessary comments for obvious logic (e.g., `apple_amount` clearly represents the number of apples).  
+
+2. **Use Comments Wisely**  
+   - Explain complex logic, business rules, or non-intuitive optimizations.  
+   - Provide context where the code’s purpose isn’t immediately clear.  
+
+3. **Avoid Over-Commenting**  
+   - Redundant comments (e.g., `# Sets x to 5`) clutter code without adding value.  
+   - Focus on **why** rather than **what** when clarification is needed.  
+
+## Key Takeaways  
+- Comments are ignored by Python and only serve as notes for developers.  
+- Use `#` for single-line comments and prefix each line in multi-line comments.  
+- Prefer self-documenting code over excessive commenting.  
+- Comments can disable code temporarily for debugging or testing.  
+
+By following these guidelines, you can maintain clean, understandable, and maintainable Python code.

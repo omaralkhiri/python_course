@@ -1,0 +1,92 @@
+# Python Arithmetic Operators Documentation
+
+## Overview
+Python provides seven arithmetic operators for performing mathematical calculations in programs. These operators follow specific rules regarding data types and operation precedence.
+
+## Operator Types
+
+### 1. Exponentiation (`**`)
+- Symbol: `**`
+- Purpose: Raises a base to the power of an exponent
+- Example: `2 ** 3` returns `8` (2 to the power of 3)
+- Type rules:
+  - Returns integer if both operands are integers
+  - Returns float if at least one operand is float
+
+### 2. Multiplication (`*`)
+- Symbol: `*`
+- Purpose: Multiplies two values
+- Example: `3 * 4` returns `12`
+- Type rules:
+  - Returns integer if both operands are integers
+  - Returns float if at least one operand is float
+
+### 3. Division (`/`)
+- Symbol: `/`
+- Purpose: Divides the left operand by the right operand
+- Example: `6 / 4` returns `1.5`
+- Special note: Always returns a float, even when dividing integers
+
+### 4. Floor Division (`//`)
+- Symbol: `//`
+- Purpose: Performs division and rounds down to the nearest integer
+- Example: 
+  - `6 // 4` returns `1`
+  - `6 // -4` returns `-2` (rounds toward negative infinity)
+- Type rules:
+  - Returns integer if both operands are integers
+  - Returns float if at least one operand is float
+
+### 5. Modulo (`%`)
+- Symbol: `%`
+- Purpose: Returns the remainder after division
+- Examples:
+  - `4 % 2` returns `0` (no remainder)
+  - `5 % 2` returns `1` (remainder of 1)
+
+### 6. Addition (`+`)
+- Symbol: `+`
+- Purpose: Adds two values
+- Example: `3 + 2` returns `5`
+
+### 7. Subtraction (`-`)
+- Symbol: `-`
+- Purpose: 
+  - Binary operator: Subtracts right operand from left operand
+  - Unary operator: Negates a value
+- Examples:
+  - Binary: `5 - 3` returns `2`
+  - Unary: `-5` returns negative five
+
+## Operator Precedence
+Operations are evaluated in this order (highest to lowest priority):
+
+1. Parentheses (sub-expressions)
+2. Unary operators (`-` for negation)
+3. Exponentiation (`**`)
+4. Multiplication (`*`), Division (`/`), Floor Division (`//`), Modulo (`%`)
+5. Addition (`+`), Subtraction (`-` binary)
+
+### Evaluation Rules:
+- Operators with same precedence are evaluated left to right
+- Sub-expressions in parentheses are evaluated first
+
+## Examples of Complex Expressions
+
+1. `10 - 6 ** 2 / 9 * 10 + 1` evaluates as:
+   - `6 ** 2` → 36
+   - `36 / 9` → 4.0
+   - `4.0 * 10` → 40.0
+   - `10 - 40.0` → -30.0
+   - `-30.0 + 1` → -29.0
+
+2. `2 * (2 + 3)` evaluates as:
+   - `(2 + 3)` → 5 (parentheses first)
+   - `2 * 5` → 10
+
+## Type Conversion Notes
+- Operations between integers and floats will promote the result to float
+- Floor division between integers returns an integer
+- Regular division always returns a float
+
+This documentation covers the essential arithmetic operations in Python and their behavior with different operand types.

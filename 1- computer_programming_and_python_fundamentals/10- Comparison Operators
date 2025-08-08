@@ -1,0 +1,49 @@
+# Python Comparison Operators Documentation  
+
+## Overview  
+Comparison operators in Python are used to compare values and return a Boolean result (`True` or `False`). These operators are essential for making decisions in code based on conditions.  
+
+## List of Comparison Operators  
+
+| Operator | Description | Example | Result |
+|----------|-------------|---------|--------|
+| `==`     | **Equal to** - Checks if two values are equal. | `2 == 2` | `True` |
+|          |             | `"hello" == "goodbye"` | `False` |
+| `!=`     | **Not equal to** - Checks if two values are not equal. | `2 != 4` | `True` |
+|          |             | `2 != 2` | `False` |
+| `>`      | **Greater than** - Checks if the left operand is greater than the right. | `5 > 3` | `True` |
+|          |             | `3 > 5` | `False` |
+| `>=`     | **Greater than or equal to** - Checks if the left operand is greater than or equal to the right. | `5 >= 5` | `True` |
+|          |             | `4 >= 6` | `False` |
+| `<`      | **Less than** - Checks if the left operand is less than the right. | `3 < 5` | `True` |
+|          |             | `5 < 3` | `False` |
+| `<=`     | **Less than or equal to** - Checks if the left operand is less than or equal to the right. | `3 <= 3` | `True` |
+|          |             | `6 <= 4` | `False` |
+
+## Usage  
+Comparison operators are commonly used in:  
+- **Conditional statements** (`if`, `elif`, `else`)  
+- **Loops** (`while`, `for` with conditions)  
+- **Boolean expressions** (filtering, validation)  
+
+### Example  
+```python
+x = 10
+y = 5
+
+if x > y:
+    print("x is greater than y")  # This will execute
+elif x == y:
+    print("x and y are equal")
+else:
+    print("x is less than y")
+```
+
+## Key Notes  
+- Comparison operators work with numbers, strings, and other compatible data types.  
+- For strings, comparisons are **lexicographical** (based on Unicode values).  
+- Chained comparisons (e.g., `1 < x <= 10`) are also supported in Python.  
+
+---
+
+This concludes the documentation on Python comparison operators. For further learning, proceed to the next topic on logical operators or conditional statements.

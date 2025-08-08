@@ -1,0 +1,60 @@
+# Function Return Values and Control Flow in Python  
+
+## Introduction  
+Functions in Python can perform actions (like printing to the console) or return values using the `return` keyword. While not all functions need to return a value explicitly, Python always implicitly returns `None` if no value is specified.  
+
+## Key Concepts  
+
+### 1. **The `return` Keyword**  
+- The `return` statement exits the function and optionally passes a value back to the caller.  
+- If `return` is encountered, Python stops executing the rest of the function.  
+
+**Example:**  
+```python  
+def add_numbers(a, b):  
+    sum = a + b  
+    return sum  # Exits here  
+    print("This line won't execute")  # Skipped  
+```  
+
+### 2. **Early Return for Control Flow**  
+- You can use `return` to exit a function early based on a condition.  
+- Useful for avoiding unnecessary computations or enforcing constraints.  
+
+**Example:**  
+```python  
+def print_sum_if_nonzero(a, b):  
+    sum = a + b  
+    if sum == 0:  
+        return  # Exits early if sum is zero  
+    print(sum)  # Only executes if sum != 0  
+```  
+
+**Usage:**  
+```python  
+print_sum_if_nonzero(4, 2)   # Output: 6  
+print_sum_if_nonzero(-1, 1)  # No output (sum is 0)  
+```  
+
+### 3. **Implicit Return of `None`**  
+- If a function does not explicitly return a value, Python returns `None`.  
+- `None` signifies the absence of a value.  
+
+**Example:**  
+```python  
+def is_even(num):  
+    if num % 2 == 0:  
+        return True  
+    # No return for odd numbers → returns None  
+
+print(is_even(6))  # Output: True  
+print(is_even(5))  # Output: None  
+```  
+
+## Best Practices  
+- Use `return` to provide meaningful results from functions.  
+- Use early returns to simplify logic and improve readability.  
+- Be mindful of implicit `None` returns when a function lacks a `return` statement.  
+
+## Conclusion  
+The `return` keyword is essential for controlling function execution and returning values. Understanding how `return` and `None` work helps in writing clear and efficient Python functions.

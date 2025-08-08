@@ -1,0 +1,88 @@
+# **Python Programming: Introduction and Setup Guide**  
+
+## **1. What is Python?**  
+Python is a high-level, interpreted, and general-purpose programming language known for its simplicity, readability, and versatility. It is widely used in various fields, including:  
+- **Web Development** (Django, Flask)  
+- **Data Science & Machine Learning** (NumPy, Pandas, TensorFlow)  
+- **Automation & Scripting**  
+- **Game Development** (Pygame)  
+- **Scientific Computing**  
+- **Artificial Intelligence**  
+
+### **Why Python?**  
+- **Easy & Intuitive**: Python’s syntax is clear and resembles natural language, making it beginner-friendly.  
+- **Free & Open Source**: Python is freely available, and its community contributes to continuous improvements.  
+- **Cross-Platform**: Works on Windows, macOS, Linux, and more.  
+- **Extensive Libraries**: A rich ecosystem of libraries and frameworks for various applications.  
+
+---  
+
+## **2. Installing Python**  
+In this course, we will use **Python 3**, the latest and most supported version.  
+
+### **Checking if Python is Installed**  
+- **Linux/macOS Users**:  
+  Open the terminal and type:  
+  ```bash  
+  python3 --version  
+  ```  
+  If installed, you’ll see the version number. If not, proceed to install it.  
+
+- **Windows Users**:  
+  Open Command Prompt and type:  
+  ```cmd  
+  python --version  
+  ```  
+  If Python is not installed, you’ll need to download it manually.  
+
+### **Installing Python**  
+1. Visit the official Python website: [https://www.python.org/downloads/](https://www.python.org/downloads/)  
+2. Download the latest version for your operating system.  
+3. Run the installer and ensure you check **"Add Python to PATH"** (Windows) for easier access.  
+
+---  
+
+## **3. Running Python Code**  
+Python code can be executed in two primary ways:  
+
+### **A. Using the Python Shell (Interactive Mode)**  
+- Open the terminal (Linux/macOS) or Command Prompt (Windows).  
+- Type `python3` (Linux/macOS) or `python` (Windows) to launch the Python shell.  
+- You can now type Python commands directly, e.g.:  
+  ```python  
+  print("Hello, World!")  
+  ```  
+- Press **Enter** to execute the code.  
+
+### **B. Using a Python Script File**  
+1. Create a file with a `.py` extension (e.g., `script.py`).  
+2. Write Python code in the file using a text editor or IDE (e.g., VS Code, PyCharm).  
+   Example (`script.py`):  
+   ```python  
+   print("This is a Python script!")  
+   ```  
+3. Run the script by typing in the terminal:  
+   ```bash  
+   python3 script.py  # Linux/macOS  
+   python script.py   # Windows  
+   ```  
+
+---  
+
+## **4. Course Approach**  
+- This course will primarily use the **Python shell** for quick demonstrations.  
+- However, you are encouraged to follow along using:  
+  - A **text editor** (VS Code, Sublime Text, Notepad++)  
+  - An **Integrated Development Environment (IDE)** (PyCharm, Spyder)  
+
+---  
+
+## **5. Next Steps**  
+Now that Python is installed, we will explore:  
+- **Basic Syntax & Data Types**  
+- **Variables & Operators**  
+- **Control Structures (Loops & Conditionals)**  
+- **Functions & Modules**  
+- **Working with Files**  
+
+Happy coding! 🚀

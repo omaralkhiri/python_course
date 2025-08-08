@@ -1,0 +1,68 @@
+# Exception Handling in Python  
+
+## Overview  
+When Python executes code and encounters an error, it **raises an exception**. An exception is a special type of data that indicates something went wrong. If the exception is not handled, the program terminates and displays an error message. However, if the exception is properly handled, the program can continue executing instead of crashing.  
+
+## Handling Exceptions with `try` and `except`  
+To handle exceptions, Python provides the `try` and `except` keywords:  
+- The code inside the `try` block is executed normally.  
+- If an exception occurs, Python stops executing the `try` block and looks for a matching `except` block.  
+- If a matching `except` block is found, its code is executed, and the program continues.  
+
+### Example:  
+```python
+try:
+    # Code that might raise an exception
+    result = 10 / 0  
+except ZeroDivisionError:
+    # Handle division by zero
+    print("Cannot divide by zero!")
+```  
+
+## Handling Different Types of Exceptions  
+Different errors can occur in a program, and Python allows you to handle them separately by specifying different `except` blocks.  
+
+### Example: Handling Multiple Exceptions  
+```python
+try:
+    num = int(input("Enter a number: "))  
+    result = 1 / num  
+except ValueError:
+    print("Invalid input: Must be a number.")  
+except ZeroDivisionError:
+    print("Cannot divide by zero!")  
+```  
+
+### Explanation:  
+- If the user enters a non-numeric value (e.g., a string), a `ValueError` is raised, and the first `except` block runs.  
+- If the user enters `0`, a `ZeroDivisionError` occurs, and the second `except` block executes.  
+
+## General Exception Handling  
+An unnamed (generic) `except` block can catch any exception that wasn't handled by previous `except` blocks.  
+
+### Rules:  
+1. **Order Matters**: Always place named exceptions before the generic `except`.  
+2. **No Duplicates**: Each exception type should appear in only one `except` block.  
+3. **Single Execution**: Only one `except` block runs per exception.  
+
+### Example:  
+```python
+try:
+    # Risky code
+    num = int(input("Enter a number: "))  
+    result = 1 / num  
+except ValueError:
+    print("Invalid input!")  
+except ZeroDivisionError:
+    print("Cannot divide by zero!")  
+except:
+    print("An unexpected error occurred!")  # Catches all other exceptions  
+```  
+
+## Key Takeaways  
+- Use `try` and `except` to handle exceptions gracefully.  
+- Specify different `except` blocks for different error types.  
+- Place a generic `except` block last to catch unexpected errors.  
+- Only one `except` block executes per exception.  
+
+By properly handling exceptions, you can make your programs more robust and user-friendly.

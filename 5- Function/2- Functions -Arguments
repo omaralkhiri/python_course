@@ -1,0 +1,72 @@
+# Python Function Parameters Documentation
+
+## Overview
+Python functions can accept values through parameters, which are specified within the parentheses of the function definition. These parameters allow functions to process input data dynamically.
+
+## Basic Parameter Usage
+```python
+def input_number(num):
+    user_input = int(input("Enter a number: "))
+    return user_input * num
+
+# Calling the function with argument 10
+input_one = input_number(10)  # If user enters 12, returns 120
+```
+
+## Multiple Parameters
+Functions can have multiple parameters, separated by commas. Arguments are matched to parameters by position.
+
+```python
+def example_function(num1, num2):
+    return num1 + num2
+
+result = example_function(10, 20)  # num1=10, num2=20
+```
+
+## Named Parameters (Keyword Arguments)
+You can explicitly specify which parameter receives which argument, making the order irrelevant.
+
+```python
+result = example_function(num2=10, num1=20)  # num1=20, num2=10
+```
+
+## Parameter Rules
+1. **Position matters** for unnamed arguments
+2. **Avoid conflicts**: Don't mix positional and named arguments for the same parameter
+   ```python
+   # This will cause an error:
+   example_function(10, num1=20)  # Conflict for num1
+   ```
+
+## Default Parameter Values
+Parameters can have default values, making them optional when calling the function.
+
+```python
+def input_number(num=10):  # Default value of 10
+    user_input = int(input("Enter a number: "))
+    return user_input * num
+
+result1 = input_number()    # Uses default num=10
+result2 = input_number(5)  # Overrides default, uses num=5
+```
+
+## Best Practices
+1. Place parameters with default values after those without
+2. Be consistent with positional vs. named arguments
+3. Document your function's parameters and their expected types
+
+## Example Walkthrough
+```python
+# Function definition with default parameter
+def multiply_input(multiplier=10):
+    num = int(input("Enter a number: "))
+    return num * multiplier
+
+# Using default value (10)
+result_a = multiply_input()  # User enters 12 → returns 120
+
+# Providing explicit value
+result_b = multiply_input(5)  # User enters 12 → returns 60
+```
+
+This documentation covers the fundamental aspects of passing values to Python functions through parameters.

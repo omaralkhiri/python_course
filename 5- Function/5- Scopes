@@ -1,0 +1,66 @@
+# Function Scope and Variable Accessibility in Python  
+
+## Overview  
+In Python, variables and parameters declared within a function are **scoped** to that function. This means they are only accessible inside the function and not outside of it. Understanding scope is crucial for managing variable access and avoiding errors in your code.  
+
+## Key Concepts  
+
+### 1. **Local Scope (Function Scope)**  
+- Variables declared inside a function (including parameters) are **local** to that function.  
+- They cannot be accessed outside the function.  
+
+#### Example:  
+```python  
+def input_number(user_input):  
+    result = user_input * 100  # `result` is local to `input_number`  
+    return result  
+
+print(input_number(5))  # Output: 500  
+print(result)  # Error: NameError, `result` is not defined globally  
+```  
+Here, `result` exists only inside `input_number()`. Trying to access it outside raises an error.  
+
+### 2. **Global Scope vs. Function Scope**  
+- If a variable is declared **outside** a function (in the global scope), it can be accessed **inside** the function.  
+- If a variable with the **same name** exists in both global and local scope, Python uses the **local** version inside the function.  
+
+#### Example:  
+```python  
+num = 10  # Global variable  
+
+def example_function():  
+    num = 20  # Local variable (different from global `num`)  
+    print(num)  # Output: 20 (uses local `num`)  
+
+example_function()  
+print(num)  # Output: 10 (global `num` remains unchanged)  
+```  
+
+### 3. **Modifying Global Variables Inside a Function**  
+By default, a function cannot modify a global variable unless explicitly declared with the `global` keyword.  
+
+#### Example:  
+```python  
+value = 50  
+
+def update_value():  
+    global value  # Allows modifying the global `value`  
+    value = 100  
+
+update_value()  
+print(value)  # Output: 100 (global `value` was changed)  
+```  
+
+## Best Practices  
+- **Avoid excessive use of `global`** – It can make code harder to debug.  
+- **Use function parameters and return values** instead of relying on global variables.  
+- **Keep variable names distinct** to avoid confusion between local and global scopes.  
+
+## Summary Table  
+| Concept | Behavior | Example |  
+|---------|----------|---------|  
+| **Local Scope** | Variables inside a function are only accessible within it. | `def func(): x = 5` (x is local) |  
+| **Global Access Inside Function** | Functions can read (but not modify) global variables by default. | `y = 10; def func(): print(y)` |  
+| **Modifying Globals** | Use `global` keyword to modify a global variable inside a function. | `global z; z = 20` |  
+
+By understanding scope rules, you can write cleaner and more predictable Python functions.

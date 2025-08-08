@@ -1,0 +1,98 @@
+# Python Loops and Control Flow Documentation  
+
+## Overview  
+This documentation covers the basics of **for loops**, **while loops**, and **control flow statements** (`break` and `continue`) in Python.  
+
+---
+
+## 1. The `for` Loop  
+A `for` loop is used to execute a block of code repeatedly based on a sequence of values.  
+
+### Syntax  
+```python  
+for variable in sequence:  
+    # Code to execute  
+```  
+
+### The `range()` Function  
+The `range()` function generates a sequence of numbers, commonly used in `for` loops.  
+
+- **Default (starts at 0, stops before n):**  
+  ```python  
+  for i in range(10):  # 0, 1, 2, ..., 9  
+      print(i)  
+  ```  
+
+- **With a start value:**  
+  ```python  
+  for i in range(5, 10):  # 5, 6, 7, 8, 9  
+      print(i)  
+  ```  
+
+---
+
+## 2. Controlling Loop Execution  
+### `break` Statement  
+- Stops the loop entirely when a condition is met.  
+- Example:  
+  ```python  
+  for i in range(5):  
+      if i == 2:  
+          break  # Exits the loop when i is 2  
+      print(i)  # Output: 0, 1  
+  ```  
+
+### `continue` Statement  
+- Skips the current iteration but continues with the next value.  
+- Example:  
+  ```python  
+  for i in range(5):  
+      if i == 2:  
+          continue  # Skips printing 2  
+      print(i)  # Output: 0, 1, 3, 4  
+  ```  
+
+---
+
+## 3. The `while` Loop  
+A `while` loop executes a block of code **as long as a condition is `True`.**  
+
+### Syntax  
+```python  
+while condition:  
+    # Code to execute  
+```  
+
+### Example  
+```python  
+count = 0  
+while count < 5:  
+    print(count)  
+    count += 1  # Output: 0, 1, 2, 3, 4  
+```  
+
+---
+
+## 4. Conditional Execution with `if-else`  
+- `if-else` statements allow conditional execution of code.  
+- Example:  
+  ```python  
+  x = 10  
+  if x > 5:  
+      print("x is greater than 5")  
+  else:  
+      print("x is 5 or less")  
+  ```  
+
+---
+
+## Summary  
+| Concept | Purpose | Example |  
+|---------|---------|---------|  
+| **`for` loop** | Repeats code for each item in a sequence | `for i in range(3): print(i)` |  
+| **`while` loop** | Repeats code while a condition is `True` | `while x < 5: x += 1` |  
+| **`break`** | Exits the loop immediately | `if i == 2: break` |  
+| **`continue`** | Skips the current iteration | `if i == 2: continue` |  
+| **`if-else`** | Executes code conditionally | `if x > 0: print("Positive")` |  
+
+This documentation provides a basic understanding of loops and control flow in Python. For more advanced usage, refer to Python's official documentation.

@@ -1,0 +1,84 @@
+# Logical Operators in Python for Age Verification
+
+## Overview
+This documentation explains how to use Python's logical operators (`and`, `or`, `not`) to evaluate conditions based on age values and print appropriate messages to the console.
+
+## Age Verification Conditions
+
+The program evaluates two age variables (`age_one` and `age_two`) and prints different messages based on these conditions:
+
+1. **Both adults**: When both ages are 18 or older
+2. **One adult**: When only one of the ages is 18 or older
+3. **Both children**: When both ages are under 18
+
+## Logical Operators
+
+### AND Operator (`and`)
+- Returns `True` only if both conditions are true
+- Used to check if both ages meet the adult threshold
+
+```python
+if age_one >= 18 and age_two >= 18:
+    print("You're both adults")
+```
+
+### OR Operator (`or`)
+- Returns `True` if at least one condition is true
+- Used to check if at least one age meets the adult threshold
+
+```python
+elif age_one >= 18 or age_two >= 18:
+    print("One of you is an adult")
+```
+
+### NOT Operator (`not`)
+- Inverts the boolean value
+- Used to check for negative conditions
+
+```python
+if not is_hungry:
+    print("You're not hungry")
+```
+
+## Complete Example
+
+```python
+age_one = 20
+age_two = 15
+
+if age_one >= 18 and age_two >= 18:
+    print("You're both adults")
+elif age_one >= 18 or age_two >= 18:
+    print("One of you is an adult")
+else:
+    print("You're both children")
+
+# Example with NOT operator
+is_hungry = False
+if not is_hungry:
+    print("You're not hungry")
+```
+
+## Output Cases
+
+1. When `age_one = 20` and `age_two = 25`:
+   ```
+   You're both adults
+   ```
+
+2. When `age_one = 20` and `age_two = 15`:
+   ```
+   One of you is an adult
+   ```
+
+3. When `age_one = 16` and `age_two = 17`:
+   ```
+   You're both children
+   ```
+
+4. When `is_hungry = False`:
+   ```
+   You're not hungry
+   ```
+
+This documentation provides a clear guide for implementing age-based conditional logic using Python's logical operators.

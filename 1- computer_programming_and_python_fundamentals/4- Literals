@@ -1,0 +1,70 @@
+# Python Literals Documentation  
+
+Literals in Python are used to encode data directly into your code. A literal is a piece of data whose value is determined by itself, rather than being stored in a variable or computed. Examples of literals include numbers like `200` or `-89`, and strings like `"hello"` or `'Python'`.  
+
+## Types of Literals in Python  
+
+Python supports several types of literals:  
+
+### 1. **Integer Literals**  
+Integers are whole numbers (without fractions). They can be written in different forms:  
+
+- **Decimal (Base 10)**  
+  - Example: `201`, `289`, `-90`, `1_000_000` (underscores improve readability but are ignored by Python).  
+
+- **Octal (Base 8)**  
+  - Starts with `0o` (zero followed by 'o').  
+  - Example: `0o123` (which is `83` in decimal).  
+  - Calculation:  
+    - Each digit is multiplied by `8^position` (starting from the right at position `0`).  
+    - `0o123` = `1×8² + 2×8¹ + 3×8⁰` = `64 + 16 + 3` = `83`.  
+
+- **Hexadecimal (Base 16)**  
+  - Starts with `0x` (zero followed by 'x').  
+  - Example: `0x123` (which is `291` in decimal).  
+  - Calculation:  
+    - Each digit is multiplied by `16^position`.  
+    - `0x123` = `1×16² + 2×16¹ + 3×16⁰` = `256 + 32 + 3` = `291`.  
+
+### 2. **Floating-Point Literals**  
+Floating-point numbers have a decimal fraction.  
+
+- Example: `3.14`, `-0.001`, `2.0`.  
+- Scientific notation can be used for large/small numbers:  
+  - Example: `1.23e5` = `123000.0`, `9.87e-3` = `0.00987`.  
+
+### 3. **String Literals**  
+Strings represent text and must be enclosed in quotes.  
+
+- **Single quotes:** `'Hello'`  
+- **Double quotes:** `"Python"`  
+- **Using quotes inside strings:**  
+  - Alternate quotes: `"It's a string"` or `'He said, "Hi!"'`.  
+  - Escape character (`\`): `"She said, \"Hello!\""`.  
+- Escape sequences:  
+  - `\n` (newline), `\t` (tab), `\\` (backslash).  
+
+### 4. **Boolean Literals**  
+Boolean values represent truthiness and can only be `True` or `False`.  
+
+- Example: `True`, `False`.  
+- In numeric contexts:  
+  - `True` = `1`  
+  - `False` = `0`.  
+
+## Summary  
+
+| Literal Type  | Examples                     | Notes                                      |  
+|--------------|-----------------------------|--------------------------------------------|  
+| **Integer**  | `42`, `-7`, `0o12`, `0xFF`  | Can be decimal, octal, or hexadecimal.     |  
+| **Float**    | `3.14`, `-2.5e3`            | Supports scientific notation.              |  
+| **String**   | `"Hello"`, `'World'`        | Escape sequences (`\n`, `\"`) supported.   |  
+| **Boolean**  | `True`, `False`             | Equivalent to `1` and `0` numerically.     |  
+
+### Key Points:  
+- Literals are fixed values directly written in code.  
+- Different numeric bases (`0o` for octal, `0x` for hexadecimal).  
+- Strings can use single or double quotes, with escape sequences for special characters.  
+- Booleans are binary (`True`/`False`).  
+
+This concludes the overview of Python literals. For further learning, proceed to the next section.

@@ -1,0 +1,84 @@
+# **Function Documentation: `input_number()`**  
+
+## **Overview**  
+The `input_number()` function is a user-defined function that simplifies the process of prompting the user for numerical input and converting it into an integer. This function enhances code reusability, reduces redundancy, and minimizes potential bugs by encapsulating repetitive logic.  
+
+---  
+
+## **Function Definition**  
+```python
+def input_number():
+    number = int(input("Enter a number: "))
+    return number
+```  
+
+### **Parameters**  
+This function does not take any parameters.  
+
+### **Return Value**  
+- **`number`** (*int*) – The integer value entered by the user.  
+
+---  
+
+## **How It Works**  
+1. The function prompts the user with the message: `"Enter a number: "`.  
+2. The user's input is captured as a string using the built-in `input()` function.  
+3. The string input is converted to an integer using `int()`.  
+4. The converted integer is returned using the `return` keyword.  
+
+---  
+
+## **Usage Example**  
+```python
+# Calling the function and storing the returned value
+input_one = input_number()  
+input_two = input_number()  
+
+# Printing the stored values  
+print("First input:", input_one)  
+print("Second input:", input_two)  
+```  
+
+### **Expected Output**  
+If the user enters `10` and `34`, the output will be:  
+```
+First input: 10  
+Second input: 34  
+```  
+
+---  
+
+## **Key Concepts**  
+1. **Function Definition (`def`)**  
+   - The `def` keyword is used to define a new function in Python.  
+   - The function name (`input_number`) follows `def` and is followed by parentheses `()` and a colon `:`.  
+
+2. **Function Body**  
+   - Contains the logic executed when the function is called.  
+   - In this case, it includes `input()` and `int()` conversions.  
+
+3. **Return Statement**  
+   - The `return` keyword specifies the value that the function sends back to the caller.  
+   - Without `return`, the function would execute but not provide any output for further use.  
+
+4. **Function Invocation**  
+   - A function must be defined before it is called.  
+   - Calling a function before its definition results in a `NameError`.  
+
+---  
+
+## **Benefits of Using Functions**  
+- **Reduces Code Duplication** – Avoids rewriting the same logic multiple times.  
+- **Improves Readability** – Makes the code cleaner and easier to understand.  
+- **Enhances Maintainability** – Changes need to be made in only one place.  
+- **Prevents Bugs** – Minimizes errors from repeated code blocks.  
+
+---  
+
+## **Conclusion**  
+The `input_number()` function demonstrates how custom functions can streamline repetitive tasks, improve code organization, and enhance efficiency. By encapsulating the input-handling logic, the function ensures consistency and reusability across different parts of a program.  
+
+For further learning, explore functions with parameters, default values, and different return types.  
+
+---  
+**End of Documentation**

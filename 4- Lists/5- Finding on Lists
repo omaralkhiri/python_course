@@ -1,0 +1,54 @@
+# Python List Membership Checking Documentation
+
+## Checking if an Element Exists in a List
+
+Python provides simple syntax to check whether an element is present in a list using the `in` operator.
+
+### Syntax
+```python
+element in list
+```
+
+### Parameters
+- `element`: The item you want to check for in the list
+- `list`: The list you want to search through
+
+### Return Value
+- Returns `True` if the element is found in the list
+- Returns `False` if the element is not found in the list
+
+### Example
+```python
+letters = ['a', 'b', 'c', 'd']
+result = 'b' in letters
+print(result)  # Output: True
+```
+
+## Checking if an Element Does Not Exist in a List
+
+Python also provides the `not in` operator to check if an element is absent from a list.
+
+### Syntax
+```python
+element not in list
+```
+
+### Parameters
+- `element`: The item you want to check for absence in the list
+- `list`: The list you want to search through
+
+### Return Value
+- Returns `True` if the element is NOT found in the list
+- Returns `False` if the element IS found in the list
+
+### Example
+```python
+letters = ['a', 'b', 'c', 'd']
+result = 'e' not in letters
+print(result)  # Output: True
+```
+
+## Notes
+- These operators work with any iterable, not just lists
+- The check is case-sensitive for strings
+- For custom objects, the `__contains__()` method determines the behavior of `in` and `not in`

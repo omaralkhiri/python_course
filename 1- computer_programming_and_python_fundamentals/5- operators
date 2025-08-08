@@ -1,0 +1,113 @@
+# Python Arithmetic Operators Documentation  
+
+## Overview  
+Python provides seven types of arithmetic operators for performing mathematical calculations. These operators allow you to compute values using basic arithmetic operations, exponentiation, division with remainders, and more.  
+
+## Types of Arithmetic Operators  
+
+### 1. **Exponentiation (`**`)**  
+   - Computes the power of a base raised to an exponent.  
+   - Syntax: `base ** exponent`  
+   - Example:  
+     ```python  
+     2 ** 3  # Returns 8 (2 raised to the power of 3)  
+     ```  
+   - **Note**: If both operands are integers, the result is an integer. If at least one operand is a float, the result is a float.  
+
+### 2. **Multiplication (`*`)**  
+   - Multiplies two values.  
+   - Syntax: `a * b`  
+   - Example:  
+     ```python  
+     3 * 4  # Returns 12  
+     2.5 * 4  # Returns 10.0 (since one operand is a float)  
+     ```  
+   - **Note**: Follows the same integer/float rule as exponentiation.  
+
+### 3. **Division (`/`)**  
+   - Divides the left operand by the right operand.  
+   - **Always returns a float**, even if operands are integers.  
+   - Syntax: `a / b`  
+   - Example:  
+     ```python  
+     6 / 3  # Returns 2.0  
+     5 / 2  # Returns 2.5  
+     ```  
+
+### 4. **Floor Division (`//`)**  
+   - Performs division and returns the largest integer less than or equal to the result.  
+   - If both operands are integers, the result is an integer.  
+   - Syntax: `a // b`  
+   - Example:  
+     ```python  
+     6 // 4  # Returns 1 (since 6/4 = 1.5, rounded down to 1)  
+     -6 // 4  # Returns -2 (rounded down toward negative infinity)  
+     ```  
+
+### 5. **Modulo (`%`)**  
+   - Returns the remainder after division.  
+   - Syntax: `a % b`  
+   - Example:  
+     ```python  
+     5 % 2  # Returns 1 (remainder of 5 divided by 2)  
+     4 % 2  # Returns 0 (no remainder)  
+     ```  
+
+### 6. **Addition (`+`)**  
+   - Adds two values.  
+   - Syntax: `a + b`  
+   - Example:  
+     ```python  
+     3 + 5  # Returns 8  
+     ```  
+
+### 7. **Subtraction (`-`)**  
+   - Subtracts the right operand from the left operand.  
+   - Can also be used as a **unary operator** (negation).  
+   - Syntax (binary): `a - b`  
+   - Syntax (unary): `-a`  
+   - Example:  
+     ```python  
+     10 - 6  # Returns 4  
+     -5  # Returns -5 (unary negation)  
+     ```  
+
+## Operator Precedence  
+When multiple operators are used in an expression, Python evaluates them in a specific order (from highest to lowest precedence):  
+
+1. **Parentheses `( )`** (highest priority, evaluated first)  
+2. **Unary operators** (e.g., `-x`)  
+3. **Exponentiation (`**`)**  
+4. **Multiplication (`*`), Division (`/`), Floor Division (`//`), Modulo (`%`)** (evaluated left to right if same precedence)  
+5. **Addition (`+`), Subtraction (`-`)** (evaluated left to right if same precedence)  
+
+### Example:  
+```python  
+10 - 6 ** 2 / 9 * 10 + 1  
+```  
+**Step-by-step evaluation:**  
+1. Exponentiation: `6 ** 2 = 36`  
+2. Division: `36 / 9 = 4.0`  
+3. Multiplication: `4.0 * 10 = 40.0`  
+4. Subtraction: `10 - 40.0 = -30.0`  
+5. Addition: `-30.0 + 1 = -29.0`  
+
+### Parentheses Override Precedence  
+Expressions inside parentheses are evaluated first.  
+```python  
+2 * (2 + 3)  # Returns 10 (2+3 is evaluated first)  
+```  
+
+## Key Notes  
+- **Integer vs. Float Results**:  
+  - If both operands are integers, operations like `+`, `-`, `*`, `**`, and `//` return integers.  
+  - Division (`/`) always returns a float.  
+  - If at least one operand is a float, the result is a float (except for `//` with mixed types, which returns a float if the result is not a whole number).  
+
+- **Floor Division Rounding**:  
+  - Rounds **toward negative infinity** (e.g., `-6 // 4` returns `-2`).  
+
+- **Modulo Behavior**:  
+  - Returns the remainder after division (e.g., `5 % 2` returns `1`).  
+
+This documentation provides a comprehensive guide to Python's arithmetic operators, their usage, and precedence rules.

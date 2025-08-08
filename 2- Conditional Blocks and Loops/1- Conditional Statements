@@ -1,0 +1,108 @@
+# Python Conditional Statements Documentation  
+
+## Overview  
+Conditional statements in Python allow you to execute specific blocks of code based on whether a given condition is `True` or `False`. The primary keywords used for conditional execution are:  
+- `if`  
+- `elif` (short for "else if")  
+- `else`  
+
+## Syntax & Usage  
+
+### 1. The `if` Statement  
+The `if` statement checks a condition. If the condition is `True`, the indented code block under it executes. Otherwise, it is skipped.  
+
+#### Syntax:  
+```python  
+if condition:  
+    # Code to execute if condition is True  
+```  
+
+#### Example:  
+```python  
+age = int(input("Enter your age: "))  
+if age >= 18:  
+    print("You're an adult")  
+```  
+
+**Key Notes:**  
+- A colon (`:`) must follow the condition.  
+- The code block under `if` must be indented (using spaces or tabs, consistently).  
+
+---  
+
+### 2. The `else` Statement  
+The `else` statement provides an alternative block of code that executes when the `if` condition is `False`.  
+
+#### Syntax:  
+```python  
+if condition:  
+    # Code if condition is True  
+else:  
+    # Code if condition is False  
+```  
+
+#### Example:  
+```python  
+age = int(input("Enter your age: "))  
+if age >= 18:  
+    print("You're an adult")  
+else:  
+    print("You're not an adult yet")  
+```  
+
+---  
+
+### 3. The `elif` Statement  
+The `elif` statement allows checking multiple conditions sequentially. If the first `if` condition is `False`, Python checks the `elif` condition.  
+
+#### Syntax:  
+```python  
+if condition1:  
+    # Code if condition1 is True  
+elif condition2:  
+    # Code if condition2 is True  
+else:  
+    # Code if all conditions are False  
+```  
+
+#### Example:  
+```python  
+age = int(input("Enter your age: "))  
+if age > 18:  
+    print("You're older than 18")  
+elif age == 18:  
+    print("You're exactly 18 years old")  
+else:  
+    print("You're younger than 18")  
+```  
+
+**Key Notes:**  
+- Only the first `True` condition’s block executes; subsequent `elif`/`else` blocks are skipped.  
+- `elif` must come after an `if` and before an `else`.  
+
+---  
+
+## Nested Conditionals  
+You can place conditional statements inside other conditionals for more complex logic.  
+
+#### Example:  
+```python  
+age = int(input("Enter your age: "))  
+if age >= 18:  
+    if age == 18:  
+        print("You're exactly 18!")  
+    else:  
+        print("You're an adult")  
+else:  
+    print("You're a minor")  
+```  
+
+---  
+
+## Summary  
+- Use `if` to check a condition.  
+- Use `elif` to check additional conditions if the first `if` is `False`.  
+- Use `else` to define a default block when all conditions are `False`.  
+- Always use proper indentation and colons (`:`).  
+
+This structure allows flexible control over code execution based on different conditions.

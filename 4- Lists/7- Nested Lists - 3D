@@ -1,0 +1,52 @@
+# Documentation: 3D Arrays in Python  
+
+## Overview  
+A **3D array** is a list that contains multiple layers of 2D arrays. In this example, we model a school building where:  
+- The **first dimension** represents different **floors** (classrooms stacked vertically).  
+- The **second dimension** represents **rows** in a classroom.  
+- The **third dimension** represents **seats** in a row.  
+
+## Structure  
+A 3D array in Python is structured as a **list of lists of lists**:  
+```python  
+school = [  
+    # Floor 0 (Ground floor)  
+    [  
+        ["Alice", "Bob", "Charlie"],  # Row 0  
+        ["David", "Eve", "Frank"],     # Row 1  
+        ["Grace", "Max", "Hannah"]     # Row 2  
+    ],  
+    # Floor 1  
+    [  
+        ["Ian", "Jane", "Kevin"],  
+        ["Lily", "Mike", "Nina"],  
+        ["Oscar", "Paula", "Quinn"]  
+    ]  
+]  
+```  
+
+## Accessing Elements  
+To retrieve a specific student, we use three indices:  
+1. **Floor index** (0-based).  
+2. **Row index** (0-based).  
+3. **Seat index** (0-based).  
+
+### Example: Accessing "Max"  
+- **Floor**: First floor → `0`  
+- **Row**: Third row → `2`  
+- **Seat**: Second seat → `1`  
+
+```python  
+student = school[0][2][1]  # Retrieves "Max"  
+print(student)  # Output: "Max"  
+```  
+
+## Use Cases  
+- Representing **3D grids** (e.g., buildings, game maps).  
+- Storing **multi-layered data** (e.g., time-series of 2D images).  
+
+## Key Notes  
+- **Zero-indexing**: Python uses `0` for the first element.  
+- **Higher dimensions**: Extending this logic, 4D+ arrays are possible but less common.  
+
+This structure is also known as a **nested list** or **multi-dimensional array**.

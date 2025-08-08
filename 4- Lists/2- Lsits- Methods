@@ -1,0 +1,64 @@
+# Python List Methods Documentation  
+
+Lists in Python are versatile data structures that come with built-in methods for manipulation. Methods are specialized functions that belong to the data they operate on. Unlike standalone functions, methods are called on the list object itself.  
+
+## Key List Methods  
+
+### 1. **`append()`**  
+   - **Purpose**: Adds a new item to the **end** of the list.  
+   - **Example**:  
+     ```python  
+     countries = ["USA", "Canada", "Mexico"]  
+     countries.append("Brazil")  
+     print(countries)  # Output: ["USA", "Canada", "Mexico", "Brazil"]  
+     ```  
+
+### 2. **`insert()`**  
+   - **Purpose**: Inserts a new item at a **specific position** in the list.  
+   - **Arguments**:  
+     - First argument: The **index** where the new value should be inserted.  
+     - Second argument: The value to insert.  
+   - **Example**:  
+     ```python  
+     countries.insert(1, "France")  
+     print(countries)  # Output: ["USA", "France", "Canada", "Mexico", "Brazil"]  
+     ```  
+
+### 3. **Swapping Values in a List**  
+   - **Manual Method**: Using a temporary variable.  
+     ```python  
+     temp = countries[0]  
+     countries[0] = countries[1]  
+     countries[1] = temp  
+     ```  
+   - **Pythonic Method**: Direct swapping in one line.  
+     ```python  
+     countries[0], countries[1] = countries[1], countries[0]  
+     ```  
+
+### 4. **`sort()`**  
+   - **Purpose**: Sorts the list **in ascending order** (numbers: low to high; strings: A to Z).  
+   - **Modifies Original List**: The changes are applied to the list itself.  
+   - **Example**:  
+     ```python  
+     ages = [23, 19, 45, 32]  
+     ages.sort()  
+     print(ages)  # Output: [19, 23, 32, 45]  
+     ```  
+
+### 5. **`reverse()`**  
+   - **Purpose**: Reverses the order of elements in the list (first becomes last, last becomes first).  
+   - **Example**:  
+     ```python  
+     ages.reverse()  
+     print(ages)  # Output: [45, 32, 23, 19]  
+     ```  
+
+## Summary  
+- **`append()`** → Adds to the end.  
+- **`insert()`** → Adds at a specified index.  
+- **Swapping** → Use `list[i], list[j] = list[j], list[i]`.  
+- **`sort()`** → Orders elements (ascending by default).  
+- **`reverse()`** → Flips the list order.  
+
+These methods allow efficient manipulation of lists in Python. Always remember that `sort()` and `reverse()` modify the original list.

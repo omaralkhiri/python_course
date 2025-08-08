@@ -1,0 +1,154 @@
+# Bitwise Operations Documentation  
+
+## Overview  
+Bitwise operators allow manipulation of individual bits within integer values. These operators perform operations at the binary level, making them useful for low-level programming, optimizations, and certain mathematical operations.  
+
+## Bitwise Operators  
+
+### 1. Bitwise AND (`&`)  
+Performs a **logical AND** on each corresponding pair of bits. The result is `1` only if both bits are `1`; otherwise, it returns `0`.  
+
+**Example:**  
+```python  
+15 & 22  
+```  
+Binary representation:  
+- `15` → `01111`  
+- `22` → `10110`  
+Bitwise AND:  
+```  
+  01111  
+& 10110  
+  -----  
+  00110 (6 in decimal)  
+```  
+**Output:** `6`  
+
+---
+
+### 2. Bitwise OR (`|`)  
+Performs a **logical OR** on each corresponding pair of bits. The result is `1` if at least one of the bits is `1`.  
+
+**Example:**  
+```python  
+15 | 22  
+```  
+Bitwise OR:  
+```  
+  01111  
+| 10110  
+  -----  
+  11111 (31 in decimal)  
+```  
+**Output:** `31`  
+
+---
+
+### 3. Bitwise XOR (`^`)  
+Performs an **exclusive OR (XOR)** on each corresponding pair of bits. The result is `1` if **only one** of the bits is `1` (but not both).  
+
+**Example:**  
+```python  
+15 ^ 22  
+```  
+Bitwise XOR:  
+```  
+  01111  
+^ 10110  
+  -----  
+  11001 (25 in decimal)  
+```  
+**Output:** `25`  
+
+---
+
+### 4. Bitwise NOT (`~`)  
+Performs a **logical NOT**, inverting all bits. Since integers are stored in **two's complement** form, the result is equivalent to `-(x + 1)`.  
+
+**Example:**  
+```python  
+~22  
+```  
+Binary representation:  
+- `22` → `10110`  
+Bitwise NOT:  
+```  
+~10110 → 01001 (inverts bits)  
+```  
+In two's complement, this represents `-23`.  
+
+**Output:** `-23`  
+
+---
+
+## Bit Shifting  
+Bit shifting moves bits left or right by a specified number of positions, effectively multiplying or dividing by powers of 2.  
+
+### 1. Right Shift (`>>`)  
+Shifts bits to the **right**, discarding the shifted bits. Equivalent to **integer division by `2ⁿ`** (where `n` is the shift amount).  
+
+**Example:**  
+```python  
+22 >> 1  # Shift right by 1  
+```  
+Binary:  
+- `22` → `10110`  
+After shifting right by 1:  
+```  
+10110 → 01011 (11 in decimal)  
+```  
+**Output:** `11` (same as `22 // 2`)  
+
+**Shift by 2:**  
+```python  
+22 >> 2  # Equivalent to 22 // 4  
+```  
+Result: `5`  
+
+---
+
+### 2. Left Shift (`<<`)  
+Shifts bits to the **left**, filling new positions with `0`. Equivalent to **multiplying by `2ⁿ`**.  
+
+**Example:**  
+```python  
+22 << 1  # Shift left by 1  
+```  
+Binary:  
+- `22` → `10110`  
+After shifting left by 1:  
+```  
+10110 → 101100 (44 in decimal)  
+```  
+**Output:** `44` (same as `22 * 2`)  
+
+**Shift by 2:**  
+```python  
+22 << 2  # Equivalent to 22 * 4  
+```  
+Result: `88`  
+
+---
+
+## Key Notes  
+- **Bitwise operators only work with integers** (not floating-point numbers).  
+- **Right shift (`>>`)** performs **floor division by `2ⁿ`**.  
+- **Left shift (`<<`)** performs **multiplication by `2ⁿ`**.  
+- **Bitwise operations are useful** for:  
+  - Optimizing mathematical operations (e.g., fast multiplication/division by 2).  
+  - Low-level data manipulation (e.g., flags, binary protocols).  
+
+---
+
+## Summary Table  
+
+| Operator | Description               | Example (`15` & `22`) | Result |
+|----------|---------------------------|----------------------|--------|
+| `&`      | Bitwise AND               | `15 & 22`            | `6`    |
+| `|`      | Bitwise OR                | `15 | 22`            | `31`   |
+| `^`      | Bitwise XOR               | `15 ^ 22`            | `25`   |
+| `~`      | Bitwise NOT               | `~22`                | `-23`  |
+| `>>`     | Right Shift (Divide by 2ⁿ)| `22 >> 1`            | `11`   |
+| `<<`     | Left Shift (Multiply by 2ⁿ)| `22 << 1`           | `44`   |
+
+This concludes the documentation on bitwise operations. Use these operators carefully, as they directly manipulate binary representations of data.

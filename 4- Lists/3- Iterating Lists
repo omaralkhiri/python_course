@@ -1,0 +1,53 @@
+# Documentation: Calculating Average Age Using a For Loop  
+
+## Overview  
+This document explains how to calculate the average age from a list of ages using a `for` loop in Python. The process involves summing all the ages in the list and then dividing the total by the number of ages in the list.  
+
+## Steps to Calculate the Average Age  
+
+### 1. Initialize a Variable to Store the Total  
+Before looping through the list, create a variable (e.g., `total`) to accumulate the sum of all ages.  
+
+```python  
+total = 0  
+```  
+
+### 2. Loop Through the List of Ages  
+Use a `for` loop to iterate over each age in the list and add it to `total`.  
+
+```python  
+ages = [55, 42, 37, 64]  # Example list of ages  
+for age in ages:  
+    total += age  
+```  
+
+- On each iteration, the current `age` is added to `total`.  
+- After the loop completes, `total` will contain the sum of all ages (e.g., `198`).  
+
+### 3. Calculate the Average  
+Divide the `total` by the number of ages in the list (obtained using `len()`).  
+
+```python  
+average = total / len(ages)  
+```  
+
+### 4. Print the Result  
+Display the calculated average.  
+
+```python  
+print("The average age is:", average)  
+```  
+
+### Example Output  
+If the input list is `[55, 42, 37, 64]`, the output will be:  
+
+```  
+The average age is: 49.5  
+```  
+
+## Summary  
+- **Total Calculation**: The `for` loop accumulates the sum of all ages in `total`.  
+- **Average Calculation**: The average is obtained by dividing `total` by the length of the list.  
+- **Result**: The average age is printed, which may be a floating-point number (e.g., `49.5`).  
+
+This approach efficiently computes the average age using basic looping and arithmetic operations in Python.

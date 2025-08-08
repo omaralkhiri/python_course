@@ -1,0 +1,115 @@
+# Python Dictionaries Documentation  
+
+## Overview  
+A dictionary in Python is a collection of key-value pairs. Dictionaries are mutable, unordered, and indexed by keys (rather than numerical indices like lists). They are defined using curly braces `{}`, with keys and values separated by colons `:`.  
+
+## Creating a Dictionary  
+```python  
+usernames = {  
+    "Sarah": "sarah123",  
+    "Max": "max456",  
+    "Joe": "joe789"  
+}  
+```  
+
+## Accessing Dictionary Values  
+To retrieve a value, use its key inside square brackets:  
+```python  
+print(usernames["Sarah"])  # Output: "sarah123"  
+```  
+⚠️ **Note:** Accessing a non-existent key raises a `KeyError`.  
+
+## Dictionary Methods  
+
+### 1. `keys()`  
+Returns an iterable containing all keys in the dictionary.  
+```python  
+for key in usernames.keys():  
+    print(key)  
+```  
+**Output:**  
+```  
+Sarah  
+Max  
+Joe  
+```  
+
+### 2. `values()`  
+Returns an iterable containing all values in the dictionary.  
+```python  
+for value in usernames.values():  
+    print(value)  
+```  
+**Output:**  
+```  
+sarah123  
+max456  
+joe789  
+```  
+
+### 3. `items()`  
+Returns an iterable of tuples, where each tuple is a `(key, value)` pair.  
+```python  
+for key, value in usernames.items():  
+    print(f"{key} - {value}")  
+```  
+**Output:**  
+```  
+Sarah - sarah123  
+Max - max456  
+Joe - joe789  
+```  
+
+## Modifying a Dictionary  
+
+### Updating a Value  
+Assign a new value to an existing key:  
+```python  
+usernames["Max"] = "max123"  
+print(usernames)  
+```  
+**Output:**  
+```  
+{"Sarah": "sarah123", "Max": "max123", "Joe": "joe789"}  
+```  
+
+### Adding a New Key-Value Pair  
+Use the `update()` method or direct assignment:  
+```python  
+usernames.update({"Chloe": "chloe123"})  
+# OR  
+usernames["Chloe"] = "chloe123"  
+```  
+
+### Removing a Key-Value Pair  
+Use the `del` keyword:  
+```python  
+del usernames["Max"]  
+```  
+
+### Clearing the Dictionary  
+Remove all items with `clear()`:  
+```python  
+usernames.clear()  
+```  
+
+### Removing the Last Item  
+Use `popitem()` (removes the last inserted item in Python 3.7+):  
+```python  
+usernames.popitem()  
+```  
+
+### Copying a Dictionary  
+Create a shallow copy using `copy()`:  
+```python  
+usernames_copy = usernames.copy()  
+```  
+
+## Summary  
+- **Dictionaries** store key-value pairs.  
+- **Access values** using keys.  
+- **Modify dictionaries** using assignment, `update()`, `del`, `popitem()`, and `clear()`.  
+- **Iterate** over keys, values, or items using `keys()`, `values()`, and `items()`.  
+- **Copy dictionaries** with `copy()`.  
+
+This documentation provides a concise reference for working with dictionaries in Python. 🚀

@@ -1,0 +1,39 @@
+# While Loop Documentation  
+
+## Overview  
+The `while` keyword allows you to execute a block of code repeatedly as long as a specified condition remains `True`. This is useful for scenarios where you need to keep running code until a certain condition is met.  
+
+## Syntax  
+```python  
+while condition:  
+    # Code to execute while condition is True  
+else:  
+    # Optional: Code to execute when the condition becomes False  
+```  
+
+## Example: Guessing Game  
+The following example demonstrates a simple guessing game where the user must guess a secret number (in this case, `3`). The loop continues prompting the user until they guess correctly.  
+
+```python  
+secret_number = 3  
+guess = int(input("Guess a number between 0 and 5: "))  
+
+while guess != secret_number:  
+    guess = int(input("Try again! Guess a number between 0 and 5: "))  
+else:  
+    print("Congratulations! You got it.")  
+```  
+
+### Explanation:  
+1. **Initial Guess**: The user is prompted to input their first guess.  
+2. **Loop Condition**: The `while` loop checks if the guess is **not equal** to the secret number (`3`).  
+   - If `True`, the loop continues, prompting the user again.  
+   - If `False`, the loop exits, and the `else` block runs.  
+3. **Else Block**: Executes only when the loop condition becomes `False` (i.e., the user guesses correctly), printing a congratulatory message.  
+
+## Key Notes  
+- The loop **stops** when the condition evaluates to `False`.  
+- The `else` block is **optional** and runs only if the loop terminates normally (not via `break`).  
+- Ensure the loop condition eventually becomes `False` to avoid **infinite loops**.  
+
+This structure is useful for repetitive tasks where exit conditions depend on dynamic input or computations.

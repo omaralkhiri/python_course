@@ -1,0 +1,36 @@
+# Function Documentation: `multiply_values`
+
+## Description
+The `multiply_values` function takes a list of numbers as input, multiplies each element by 2, and returns a new list containing the multiplied values. If the input is not a list, the function will raise an error since it cannot iterate over non-list data types (e.g., integers, strings).
+
+## Parameters
+- `input_list` (list): A list of numerical values (integers or floats) to be multiplied by 2.  
+  **Note:** Passing a non-list (e.g., integer, string) will result in an error.
+
+## Returns
+- `multiplied_values` (list): A new list where each element is the corresponding value from `input_list` multiplied by 2.  
+  Example: If `input_list = [1, 2, 3]`, returns `[2, 4, 6]`.
+
+## Behavior
+1. Initializes an empty list called `multiplied_values`.
+2. Iterates over each element in `input_list`.
+3. Multiplies the current element by 2 and appends the result to `multiplied_values`.
+4. Returns the populated `multiplied_values` list.
+
+## Error Handling
+- Raises a `TypeError` if `input_list` is not iterable (e.g., an integer or string).  
+  Error message: `"Cannot loop over a non-list input."`
+
+## Example Usage
+```python
+# Passing a list
+result = multiply_values([3, 5, 7])  
+print(result)  # Output: [6, 10, 14]
+
+# Passing a non-list (will raise an error)
+multiply_values(5)  # Raises TypeError: Cannot loop over an integer.
+```
+
+## Notes
+- Ensure the input is always a list of numbers. Use type-checking or exception handling if uncertain about the input type.
+- The original list remains unmodified; the function returns a new list.

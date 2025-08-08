@@ -1,0 +1,100 @@
+# Python Exception Handling Documentation
+
+## Exception Hierarchy
+Python 3 has 63 built-in exceptions organized in a tree hierarchy. All exceptions inherit from the `BaseException` class. Key relationships include:
+- `ZeroDivisionError` is a specific case of `ArithmeticError`
+- `ArithmeticError` is a specific case of `Exception`
+- `Exception` is a specific case of `BaseException`
+
+## Handling Exceptions
+### Basic Exception Handling
+```python
+try:
+    # Code that might raise an exception
+    result = 10 / 0
+except ZeroDivisionError:
+    print("Cannot divide by zero")
+except ArithmeticError:
+    print("An arithmetic error occurred")
+```
+
+### Key Points:
+1. **Order matters**: The first matching exception branch will execute
+2. **General vs specific**: More specific exceptions should come before general ones
+3. **Multiple exceptions**: Handle multiple exceptions in one branch using a tuple
+   ```python
+   except (TypeError, ValueError) as e:
+       print(f"Error occurred: {e}")
+   ```
+
+## Function Exception Handling
+Exceptions can be handled either inside or outside functions:
+
+### Inside Function Handling
+```python
+def calculate():
+    try:
+        result = 10 / 0
+    except ZeroDivisionError:
+        print("Handled inside function")
+
+calculate()
+```
+
+### Outside Function Handling
+```python
+def calculate():
+    return 10 / 0
+
+try:
+    calculate()
+except ZeroDivisionError:
+    print("Handled outside function")
+```
+
+## Raising Exceptions
+Manually raise exceptions using the `raise` keyword:
+
+### Basic Raise
+```python
+def calculate_user_input():
+    raise ZeroDivisionError("Manual division by zero")
+```
+
+### Reraising Exceptions
+```python
+try:
+    calculate_user_input()
+except ZeroDivisionError:
+    print("Partial handling")
+    raise  # Re-raises the same exception
+```
+
+## Assertions
+Use `assert` to automatically raise `AssertionError` if a condition fails:
+
+```python
+def process_data(data):
+    assert len(data) > 0, "Data cannot be empty"
+    # Continue processing
+```
+
+### Assertion Characteristics:
+- Raises `AssertionError` if expression evaluates to:
+  - `False`
+  - Zero numerical value
+  - Empty string
+  - `None`
+- Does nothing for valid conditions
+- Useful for validating assumptions in code
+
+## Best Practices
+1. Know common exceptions (`ValueError`, `TypeError`, `KeyError`, etc.)
+2. Handle exceptions at the appropriate level (function vs caller)
+3. Use specific exceptions when possible
+4. Maintain proper exception hierarchy order
+5. Use assertions for debugging and validating assumptions
+6. Document exceptions that functions may raise
+
+## Reference
+For complete exception hierarchy, consult the [Python documentation](https://docs.python.org/3/library/exceptions.html#exception-hierarchy).
